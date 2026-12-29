@@ -1,0 +1,892 @@
+{"bug_type":"109","os_version":"iPhone OS 9.3.6 (13G37)","build_version":"1.0","timestamp":"2026-12-29 10:37:54.54 -0500","app_name":"Preferences","bundleID":"com.apple.Preferences","name":"Preferences","is_first_party":true,"app_version":"1","share_with_app_devs":false,"slice_uuid":"6b5b5ca2-2b86-323d-8962-7bf249e3f11e","adam_id":0}
+Incident Identifier: 7FF0470F-80E6-4DA9-A7F7-247F5C675716
+CrashReporter Key:   976fb85b292075d25285452e6f047befa3d9602d
+Hardware Model:      iPhone4,1
+Process:             Preferences [1119]
+Path:                /Applications/Preferences.app/Preferences
+Identifier:          com.apple.Preferences
+Version:             1.0 (1)
+Code Type:           ARM (Native)
+Parent Process:      launchd [1]
+
+Date/Time:           2026-12-29 10:37:54.54 -0500
+Launch Time:         2026-12-29 10:37:52.52 -0500
+OS Version:          iOS 9.3.6 (13G37)
+Report Version:      104
+
+Exception Type:  EXC_BAD_ACCESS (SIGSEGV)
+Exception Subtype: KERN_PROTECTION_FAILURE at 0x00063ffc
+Triggered by Thread:  0
+
+Filtered syslog:
+None found
+
+Thread 0 name:  Dispatch queue: com.apple.main-thread
+Thread 0 Crashed:
+0   libsystem_pthread.dylib       	0x2303999a 0x23034000 + 22938
+1   CoreFoundation                	0x23214d3a 0x2320a000 + 44346
+2   Foundation                    	0x23a56b8c 0x23a51000 + 23436
+3   BatteryAbout9.dylib           	0x0020922c 0x200000 + 37420
+4   Foundation                    	0x23a56b48 0x23a51000 + 23368
+5   BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+6   Foundation                    	0x23a56b48 0x23a51000 + 23368
+7   BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+8   Foundation                    	0x23a56b48 0x23a51000 + 23368
+9   BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+10  Foundation                    	0x23a56b48 0x23a51000 + 23368
+11  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+12  Foundation                    	0x23a56b48 0x23a51000 + 23368
+13  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+14  Foundation                    	0x23a56b48 0x23a51000 + 23368
+15  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+16  Foundation                    	0x23a56b48 0x23a51000 + 23368
+17  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+18  Foundation                    	0x23a56b48 0x23a51000 + 23368
+19  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+20  Foundation                    	0x23a56b48 0x23a51000 + 23368
+21  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+22  Foundation                    	0x23a56b48 0x23a51000 + 23368
+23  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+24  Foundation                    	0x23a56b48 0x23a51000 + 23368
+25  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+26  Foundation                    	0x23a56b48 0x23a51000 + 23368
+27  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+28  Foundation                    	0x23a56b48 0x23a51000 + 23368
+29  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+30  Foundation                    	0x23a56b48 0x23a51000 + 23368
+31  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+32  Foundation                    	0x23a56b48 0x23a51000 + 23368
+33  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+34  Foundation                    	0x23a56b48 0x23a51000 + 23368
+35  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+36  Foundation                    	0x23a56b48 0x23a51000 + 23368
+37  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+38  Foundation                    	0x23a56b48 0x23a51000 + 23368
+39  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+40  Foundation                    	0x23a56b48 0x23a51000 + 23368
+41  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+42  Foundation                    	0x23a56b48 0x23a51000 + 23368
+43  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+44  Foundation                    	0x23a56b48 0x23a51000 + 23368
+45  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+46  Foundation                    	0x23a56b48 0x23a51000 + 23368
+47  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+48  Foundation                    	0x23a56b48 0x23a51000 + 23368
+49  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+50  Foundation                    	0x23a56b48 0x23a51000 + 23368
+51  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+52  Foundation                    	0x23a56b48 0x23a51000 + 23368
+53  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+54  Foundation                    	0x23a56b48 0x23a51000 + 23368
+55  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+56  Foundation                    	0x23a56b48 0x23a51000 + 23368
+57  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+58  Foundation                    	0x23a56b48 0x23a51000 + 23368
+59  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+60  Foundation                    	0x23a56b48 0x23a51000 + 23368
+61  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+62  Foundation                    	0x23a56b48 0x23a51000 + 23368
+63  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+64  Foundation                    	0x23a56b48 0x23a51000 + 23368
+65  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+66  Foundation                    	0x23a56b48 0x23a51000 + 23368
+67  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+68  Foundation                    	0x23a56b48 0x23a51000 + 23368
+69  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+70  Foundation                    	0x23a56b48 0x23a51000 + 23368
+71  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+72  Foundation                    	0x23a56b48 0x23a51000 + 23368
+73  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+74  Foundation                    	0x23a56b48 0x23a51000 + 23368
+75  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+76  Foundation                    	0x23a56b48 0x23a51000 + 23368
+77  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+78  Foundation                    	0x23a56b48 0x23a51000 + 23368
+79  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+80  Foundation                    	0x23a56b48 0x23a51000 + 23368
+81  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+82  Foundation                    	0x23a56b48 0x23a51000 + 23368
+83  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+84  Foundation                    	0x23a56b48 0x23a51000 + 23368
+85  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+86  Foundation                    	0x23a56b48 0x23a51000 + 23368
+87  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+88  Foundation                    	0x23a56b48 0x23a51000 + 23368
+89  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+90  Foundation                    	0x23a56b48 0x23a51000 + 23368
+91  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+92  Foundation                    	0x23a56b48 0x23a51000 + 23368
+93  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+94  Foundation                    	0x23a56b48 0x23a51000 + 23368
+95  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+96  Foundation                    	0x23a56b48 0x23a51000 + 23368
+97  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+98  Foundation                    	0x23a56b48 0x23a51000 + 23368
+99  BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+100 Foundation                    	0x23a56b48 0x23a51000 + 23368
+101 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+102 Foundation                    	0x23a56b48 0x23a51000 + 23368
+103 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+104 Foundation                    	0x23a56b48 0x23a51000 + 23368
+105 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+106 Foundation                    	0x23a56b48 0x23a51000 + 23368
+107 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+108 Foundation                    	0x23a56b48 0x23a51000 + 23368
+109 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+110 Foundation                    	0x23a56b48 0x23a51000 + 23368
+111 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+112 Foundation                    	0x23a56b48 0x23a51000 + 23368
+113 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+114 Foundation                    	0x23a56b48 0x23a51000 + 23368
+115 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+116 Foundation                    	0x23a56b48 0x23a51000 + 23368
+117 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+118 Foundation                    	0x23a56b48 0x23a51000 + 23368
+119 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+120 Foundation                    	0x23a56b48 0x23a51000 + 23368
+121 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+122 Foundation                    	0x23a56b48 0x23a51000 + 23368
+123 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+124 Foundation                    	0x23a56b48 0x23a51000 + 23368
+125 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+126 Foundation                    	0x23a56b48 0x23a51000 + 23368
+127 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+128 Foundation                    	0x23a56b48 0x23a51000 + 23368
+129 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+130 Foundation                    	0x23a56b48 0x23a51000 + 23368
+131 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+132 Foundation                    	0x23a56b48 0x23a51000 + 23368
+133 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+134 Foundation                    	0x23a56b48 0x23a51000 + 23368
+135 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+136 Foundation                    	0x23a56b48 0x23a51000 + 23368
+137 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+138 Foundation                    	0x23a56b48 0x23a51000 + 23368
+139 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+140 Foundation                    	0x23a56b48 0x23a51000 + 23368
+141 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+142 Foundation                    	0x23a56b48 0x23a51000 + 23368
+143 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+144 Foundation                    	0x23a56b48 0x23a51000 + 23368
+145 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+146 Foundation                    	0x23a56b48 0x23a51000 + 23368
+147 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+148 Foundation                    	0x23a56b48 0x23a51000 + 23368
+149 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+150 Foundation                    	0x23a56b48 0x23a51000 + 23368
+151 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+152 Foundation                    	0x23a56b48 0x23a51000 + 23368
+153 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+154 Foundation                    	0x23a56b48 0x23a51000 + 23368
+155 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+156 Foundation                    	0x23a56b48 0x23a51000 + 23368
+157 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+158 Foundation                    	0x23a56b48 0x23a51000 + 23368
+159 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+160 Foundation                    	0x23a56b48 0x23a51000 + 23368
+161 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+162 Foundation                    	0x23a56b48 0x23a51000 + 23368
+163 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+164 Foundation                    	0x23a56b48 0x23a51000 + 23368
+165 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+166 Foundation                    	0x23a56b48 0x23a51000 + 23368
+167 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+168 Foundation                    	0x23a56b48 0x23a51000 + 23368
+169 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+170 Foundation                    	0x23a56b48 0x23a51000 + 23368
+171 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+172 Foundation                    	0x23a56b48 0x23a51000 + 23368
+173 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+174 Foundation                    	0x23a56b48 0x23a51000 + 23368
+175 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+176 Foundation                    	0x23a56b48 0x23a51000 + 23368
+177 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+178 Foundation                    	0x23a56b48 0x23a51000 + 23368
+179 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+180 Foundation                    	0x23a56b48 0x23a51000 + 23368
+181 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+182 Foundation                    	0x23a56b48 0x23a51000 + 23368
+183 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+184 Foundation                    	0x23a56b48 0x23a51000 + 23368
+185 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+186 Foundation                    	0x23a56b48 0x23a51000 + 23368
+187 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+188 Foundation                    	0x23a56b48 0x23a51000 + 23368
+189 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+190 Foundation                    	0x23a56b48 0x23a51000 + 23368
+191 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+192 Foundation                    	0x23a56b48 0x23a51000 + 23368
+193 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+194 Foundation                    	0x23a56b48 0x23a51000 + 23368
+195 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+196 Foundation                    	0x23a56b48 0x23a51000 + 23368
+197 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+198 Foundation                    	0x23a56b48 0x23a51000 + 23368
+199 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+200 Foundation                    	0x23a56b48 0x23a51000 + 23368
+201 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+202 Foundation                    	0x23a56b48 0x23a51000 + 23368
+203 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+204 Foundation                    	0x23a56b48 0x23a51000 + 23368
+205 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+206 Foundation                    	0x23a56b48 0x23a51000 + 23368
+207 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+208 Foundation                    	0x23a56b48 0x23a51000 + 23368
+209 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+210 Foundation                    	0x23a56b48 0x23a51000 + 23368
+211 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+212 Foundation                    	0x23a56b48 0x23a51000 + 23368
+213 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+214 Foundation                    	0x23a56b48 0x23a51000 + 23368
+215 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+216 Foundation                    	0x23a56b48 0x23a51000 + 23368
+217 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+218 Foundation                    	0x23a56b48 0x23a51000 + 23368
+219 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+220 Foundation                    	0x23a56b48 0x23a51000 + 23368
+221 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+222 Foundation                    	0x23a56b48 0x23a51000 + 23368
+223 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+224 Foundation                    	0x23a56b48 0x23a51000 + 23368
+225 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+226 Foundation                    	0x23a56b48 0x23a51000 + 23368
+227 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+228 Foundation                    	0x23a56b48 0x23a51000 + 23368
+229 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+230 Foundation                    	0x23a56b48 0x23a51000 + 23368
+231 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+232 Foundation                    	0x23a56b48 0x23a51000 + 23368
+233 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+234 Foundation                    	0x23a56b48 0x23a51000 + 23368
+235 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+236 Foundation                    	0x23a56b48 0x23a51000 + 23368
+237 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+238 Foundation                    	0x23a56b48 0x23a51000 + 23368
+239 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+240 Foundation                    	0x23a56b48 0x23a51000 + 23368
+241 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+242 Foundation                    	0x23a56b48 0x23a51000 + 23368
+243 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+244 Foundation                    	0x23a56b48 0x23a51000 + 23368
+245 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+246 Foundation                    	0x23a56b48 0x23a51000 + 23368
+247 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+248 Foundation                    	0x23a56b48 0x23a51000 + 23368
+249 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+250 Foundation                    	0x23a56b48 0x23a51000 + 23368
+251 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+252 Foundation                    	0x23a56b48 0x23a51000 + 23368
+253 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+254 Foundation                    	0x23a56b48 0x23a51000 + 23368
+255 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+256 Foundation                    	0x23a56b48 0x23a51000 + 23368
+257 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+258 Foundation                    	0x23a56b48 0x23a51000 + 23368
+259 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+260 Foundation                    	0x23a56b48 0x23a51000 + 23368
+261 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+262 Foundation                    	0x23a56b48 0x23a51000 + 23368
+263 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+264 Foundation                    	0x23a56b48 0x23a51000 + 23368
+265 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+266 Foundation                    	0x23a56b48 0x23a51000 + 23368
+267 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+268 Foundation                    	0x23a56b48 0x23a51000 + 23368
+269 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+270 Foundation                    	0x23a56b48 0x23a51000 + 23368
+271 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+272 Foundation                    	0x23a56b48 0x23a51000 + 23368
+273 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+274 Foundation                    	0x23a56b48 0x23a51000 + 23368
+275 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+276 Foundation                    	0x23a56b48 0x23a51000 + 23368
+277 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+278 Foundation                    	0x23a56b48 0x23a51000 + 23368
+279 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+280 Foundation                    	0x23a56b48 0x23a51000 + 23368
+281 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+282 Foundation                    	0x23a56b48 0x23a51000 + 23368
+283 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+284 Foundation                    	0x23a56b48 0x23a51000 + 23368
+285 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+286 Foundation                    	0x23a56b48 0x23a51000 + 23368
+287 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+288 Foundation                    	0x23a56b48 0x23a51000 + 23368
+289 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+290 Foundation                    	0x23a56b48 0x23a51000 + 23368
+291 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+292 Foundation                    	0x23a56b48 0x23a51000 + 23368
+293 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+294 Foundation                    	0x23a56b48 0x23a51000 + 23368
+295 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+296 Foundation                    	0x23a56b48 0x23a51000 + 23368
+297 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+298 Foundation                    	0x23a56b48 0x23a51000 + 23368
+299 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+300 Foundation                    	0x23a56b48 0x23a51000 + 23368
+301 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+302 Foundation                    	0x23a56b48 0x23a51000 + 23368
+303 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+304 Foundation                    	0x23a56b48 0x23a51000 + 23368
+305 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+306 Foundation                    	0x23a56b48 0x23a51000 + 23368
+307 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+308 Foundation                    	0x23a56b48 0x23a51000 + 23368
+309 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+310 Foundation                    	0x23a56b48 0x23a51000 + 23368
+311 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+312 Foundation                    	0x23a56b48 0x23a51000 + 23368
+313 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+314 Foundation                    	0x23a56b48 0x23a51000 + 23368
+315 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+316 Foundation                    	0x23a56b48 0x23a51000 + 23368
+317 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+318 Foundation                    	0x23a56b48 0x23a51000 + 23368
+319 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+320 Foundation                    	0x23a56b48 0x23a51000 + 23368
+321 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+322 Foundation                    	0x23a56b48 0x23a51000 + 23368
+323 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+324 Foundation                    	0x23a56b48 0x23a51000 + 23368
+325 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+326 Foundation                    	0x23a56b48 0x23a51000 + 23368
+327 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+328 Foundation                    	0x23a56b48 0x23a51000 + 23368
+329 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+330 Foundation                    	0x23a56b48 0x23a51000 + 23368
+331 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+332 Foundation                    	0x23a56b48 0x23a51000 + 23368
+333 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+334 Foundation                    	0x23a56b48 0x23a51000 + 23368
+335 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+336 Foundation                    	0x23a56b48 0x23a51000 + 23368
+337 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+338 Foundation                    	0x23a56b48 0x23a51000 + 23368
+339 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+340 Foundation                    	0x23a56b48 0x23a51000 + 23368
+341 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+342 Foundation                    	0x23a56b48 0x23a51000 + 23368
+343 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+344 Foundation                    	0x23a56b48 0x23a51000 + 23368
+345 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+346 Foundation                    	0x23a56b48 0x23a51000 + 23368
+347 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+348 Foundation                    	0x23a56b48 0x23a51000 + 23368
+349 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+350 Foundation                    	0x23a56b48 0x23a51000 + 23368
+351 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+352 Foundation                    	0x23a56b48 0x23a51000 + 23368
+353 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+354 Foundation                    	0x23a56b48 0x23a51000 + 23368
+355 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+356 Foundation                    	0x23a56b48 0x23a51000 + 23368
+357 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+358 Foundation                    	0x23a56b48 0x23a51000 + 23368
+359 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+360 Foundation                    	0x23a56b48 0x23a51000 + 23368
+361 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+362 Foundation                    	0x23a56b48 0x23a51000 + 23368
+363 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+364 Foundation                    	0x23a56b48 0x23a51000 + 23368
+365 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+366 Foundation                    	0x23a56b48 0x23a51000 + 23368
+367 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+368 Foundation                    	0x23a56b48 0x23a51000 + 23368
+369 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+370 Foundation                    	0x23a56b48 0x23a51000 + 23368
+371 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+372 Foundation                    	0x23a56b48 0x23a51000 + 23368
+373 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+374 Foundation                    	0x23a56b48 0x23a51000 + 23368
+375 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+376 Foundation                    	0x23a56b48 0x23a51000 + 23368
+377 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+378 Foundation                    	0x23a56b48 0x23a51000 + 23368
+379 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+380 Foundation                    	0x23a56b48 0x23a51000 + 23368
+381 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+382 Foundation                    	0x23a56b48 0x23a51000 + 23368
+383 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+384 Foundation                    	0x23a56b48 0x23a51000 + 23368
+385 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+386 Foundation                    	0x23a56b48 0x23a51000 + 23368
+387 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+388 Foundation                    	0x23a56b48 0x23a51000 + 23368
+389 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+390 Foundation                    	0x23a56b48 0x23a51000 + 23368
+391 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+392 Foundation                    	0x23a56b48 0x23a51000 + 23368
+393 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+394 Foundation                    	0x23a56b48 0x23a51000 + 23368
+395 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+396 Foundation                    	0x23a56b48 0x23a51000 + 23368
+397 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+398 Foundation                    	0x23a56b48 0x23a51000 + 23368
+399 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+400 Foundation                    	0x23a56b48 0x23a51000 + 23368
+401 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+402 Foundation                    	0x23a56b48 0x23a51000 + 23368
+403 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+404 Foundation                    	0x23a56b48 0x23a51000 + 23368
+405 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+406 Foundation                    	0x23a56b48 0x23a51000 + 23368
+407 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+408 Foundation                    	0x23a56b48 0x23a51000 + 23368
+409 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+410 Foundation                    	0x23a56b48 0x23a51000 + 23368
+411 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+412 Foundation                    	0x23a56b48 0x23a51000 + 23368
+413 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+414 Foundation                    	0x23a56b48 0x23a51000 + 23368
+415 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+416 Foundation                    	0x23a56b48 0x23a51000 + 23368
+417 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+418 Foundation                    	0x23a56b48 0x23a51000 + 23368
+419 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+420 Foundation                    	0x23a56b48 0x23a51000 + 23368
+421 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+422 Foundation                    	0x23a56b48 0x23a51000 + 23368
+423 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+424 Foundation                    	0x23a56b48 0x23a51000 + 23368
+425 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+426 Foundation                    	0x23a56b48 0x23a51000 + 23368
+427 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+428 Foundation                    	0x23a56b48 0x23a51000 + 23368
+429 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+430 Foundation                    	0x23a56b48 0x23a51000 + 23368
+431 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+432 Foundation                    	0x23a56b48 0x23a51000 + 23368
+433 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+434 Foundation                    	0x23a56b48 0x23a51000 + 23368
+435 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+436 Foundation                    	0x23a56b48 0x23a51000 + 23368
+437 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+438 Foundation                    	0x23a56b48 0x23a51000 + 23368
+439 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+440 Foundation                    	0x23a56b48 0x23a51000 + 23368
+441 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+442 Foundation                    	0x23a56b48 0x23a51000 + 23368
+443 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+444 Foundation                    	0x23a56b48 0x23a51000 + 23368
+445 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+446 Foundation                    	0x23a56b48 0x23a51000 + 23368
+447 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+448 Foundation                    	0x23a56b48 0x23a51000 + 23368
+449 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+450 Foundation                    	0x23a56b48 0x23a51000 + 23368
+451 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+452 Foundation                    	0x23a56b48 0x23a51000 + 23368
+453 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+454 Foundation                    	0x23a56b48 0x23a51000 + 23368
+455 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+456 Foundation                    	0x23a56b48 0x23a51000 + 23368
+457 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+458 Foundation                    	0x23a56b48 0x23a51000 + 23368
+459 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+460 Foundation                    	0x23a56b48 0x23a51000 + 23368
+461 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+462 Foundation                    	0x23a56b48 0x23a51000 + 23368
+463 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+464 Foundation                    	0x23a56b48 0x23a51000 + 23368
+465 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+466 Foundation                    	0x23a56b48 0x23a51000 + 23368
+467 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+468 Foundation                    	0x23a56b48 0x23a51000 + 23368
+469 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+470 Foundation                    	0x23a56b48 0x23a51000 + 23368
+471 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+472 Foundation                    	0x23a56b48 0x23a51000 + 23368
+473 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+474 Foundation                    	0x23a56b48 0x23a51000 + 23368
+475 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+476 Foundation                    	0x23a56b48 0x23a51000 + 23368
+477 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+478 Foundation                    	0x23a56b48 0x23a51000 + 23368
+479 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+480 Foundation                    	0x23a56b48 0x23a51000 + 23368
+481 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+482 Foundation                    	0x23a56b48 0x23a51000 + 23368
+483 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+484 Foundation                    	0x23a56b48 0x23a51000 + 23368
+485 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+486 Foundation                    	0x23a56b48 0x23a51000 + 23368
+487 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+488 Foundation                    	0x23a56b48 0x23a51000 + 23368
+489 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+490 Foundation                    	0x23a56b48 0x23a51000 + 23368
+491 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+492 Foundation                    	0x23a56b48 0x23a51000 + 23368
+493 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+494 Foundation                    	0x23a56b48 0x23a51000 + 23368
+495 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+496 Foundation                    	0x23a56b48 0x23a51000 + 23368
+497 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+498 Foundation                    	0x23a56b48 0x23a51000 + 23368
+499 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+500 Foundation                    	0x23a56b48 0x23a51000 + 23368
+501 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+502 Foundation                    	0x23a56b48 0x23a51000 + 23368
+503 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+504 Foundation                    	0x23a56b48 0x23a51000 + 23368
+505 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+506 Foundation                    	0x23a56b48 0x23a51000 + 23368
+507 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+508 Foundation                    	0x23a56b48 0x23a51000 + 23368
+509 BatteryAbout9.dylib           	0x00209246 0x200000 + 37446
+510 Foundation                    	0x23a56b48 0x23a51000 + 23368
+
+Thread 1:
+0   libsystem_kernel.dylib        	0x22f8f864 0x22f7a000 + 88164
+1   libsystem_pthread.dylib       	0x23035b34 0x23034000 + 6964
+2   libsystem_pthread.dylib       	0x23035718 0x23034000 + 5912
+
+Thread 2 name:  Dispatch queue: com.apple.libdispatch-manager
+Thread 2:
+0   libsystem_kernel.dylib        	0x22f902f8 0x22f7a000 + 90872
+1   libdispatch.dylib             	0x22e85d60 0x22e6f000 + 93536
+2   libdispatch.dylib             	0x22e85abe 0x22e6f000 + 92862
+
+Thread 3:
+0   libsystem_kernel.dylib        	0x22f8f864 0x22f7a000 + 88164
+1   libsystem_pthread.dylib       	0x23035b34 0x23034000 + 6964
+2   libsystem_pthread.dylib       	0x23035718 0x23034000 + 5912
+
+Thread 0 crashed with ARM Thread State (32-bit):
+    r0: 0x14d77950    r1: 0x00000000      r2: 0x008b0800      r3: 0x00007781
+    r4: 0x14d778c0    r5: 0x008b0800      r6: 0x14d77958      r7: 0x00064018
+    r8: 0x00000000    r9: 0x00007781     r10: 0x00000000     r11: 0x14d77940
+    ip: 0x39b40000    sp: 0x00063ff4      lr: 0x00000001      pc: 0x2303999a
+  cpsr: 0x60000030
+
+Binary Images:
+0x40000 - 0x4ffff Preferences armv7  <6b5b5ca22b86323d89627bf249e3f11e> /Applications/Preferences.app/Preferences
+0x160000 - 0x163fff MobileSubstrate.dylib armv6  <db842501613d37a283e54f9b345f87c9> /Library/MobileSubstrate/MobileSubstrate.dylib
+0x1a8000 - 0x1abfff SubstrateLoader.dylib armv6  <33c1d68d751e3a7e8cc20063e1fb9083> /Library/Frameworks/CydiaSubstrate.framework/Libraries/SubstrateLoader.dylib
+0x1d4000 - 0x1d7fff AppSyncUnified-FrontBoard.dylib armv7  <420d0d8df50a3170b06aa3b8a2f7750f> /Library/MobileSubstrate/DynamicLibraries/AppSyncUnified-FrontBoard.dylib
+0x1e0000 - 0x1f7fff CydiaSubstrate armv7  <526e73d06d46383f99ad06aa35cd50e5> /Library/Frameworks/CydiaSubstrate.framework/CydiaSubstrate
+0x200000 - 0x213fff BatteryAbout9.dylib armv7  <d040b831741a37b788ef9b138d307915> /Library/MobileSubstrate/DynamicLibraries/BatteryAbout9.dylib
+0x1c32000 - 0x1c35fff PreferenceLoader.dylib armv7  <e00283e2166539159962973eeb19ffba> /Library/MobileSubstrate/DynamicLibraries/PreferenceLoader.dylib
+0x1c3b000 - 0x1c3efff libprefs.dylib armv7  <92ad938ebd88335cb35343688d1cf4ce> /usr/lib/libprefs.dylib
+0x1fe5f000 - 0x1fe86fff dyld armv7  <146dc907cdf7350eb7cf92a77291119f> /usr/lib/dyld
+0x22a2c000 - 0x22a2dfff libSystem.B.dylib armv7  <39d6d6f7c2ac3de8bb29c40a1b66368a> /usr/lib/libSystem.B.dylib
+0x22a2e000 - 0x22a79fff libc++.1.dylib armv7  <017dba6c16b63f9ebecb9ddd0d0a4520> /usr/lib/libc++.1.dylib
+0x22a7a000 - 0x22a94fff libc++abi.dylib armv7  <d32373f6c2153a509f6603750d213ffb> /usr/lib/libc++abi.dylib
+0x22a98000 - 0x22e02fff libobjc.A.dylib armv7  <94f6d325c1843f45b3a439b86fc9de15> /usr/lib/libobjc.A.dylib
+0x22e03000 - 0x22e07fff libcache.dylib armv7  <8009f99fb892331dbcb61cd740ff0f43> /usr/lib/system/libcache.dylib
+0x22e08000 - 0x22e11fff libcommonCrypto.dylib armv7  <f6db318471d732d39918ef36bde65cb7> /usr/lib/system/libcommonCrypto.dylib
+0x22e12000 - 0x22e17fff libcompiler_rt.dylib armv7  <cfa3ca12d6c2383abcaf3c8541e9b86c> /usr/lib/system/libcompiler_rt.dylib
+0x22e18000 - 0x22e1efff libcopyfile.dylib armv7  <d2b06020c3693c7b9d179434f8115ba0> /usr/lib/system/libcopyfile.dylib
+0x22e1f000 - 0x22e6efff libcorecrypto.dylib armv7  <181437f8d9e53277ace439de8b3fd1ad> /usr/lib/system/libcorecrypto.dylib
+0x22e6f000 - 0x22eb8fff libdispatch.dylib armv7  <bbb4bba2176039ab95a59d7a56f6eff8> /usr/lib/system/libdispatch.dylib
+0x22eb9000 - 0x22ebbfff libdyld.dylib armv7  <66c25d49153d3f5595d56aa729b844ef> /usr/lib/system/libdyld.dylib
+0x22ebc000 - 0x22ebcfff libkeymgr.dylib armv7  <d3fa0081ea9a3dfab033af5d873bdeec> /usr/lib/system/libkeymgr.dylib
+0x22ebd000 - 0x22ebdfff liblaunch.dylib armv7  <151c3b447b733ee38649691a33b4b730> /usr/lib/system/liblaunch.dylib
+0x22ebe000 - 0x22ec1fff libmacho.dylib armv7  <9bf39a94c56133d093fdc05c41caa7c9> /usr/lib/system/libmacho.dylib
+0x22ec2000 - 0x22ec3fff libremovefile.dylib armv7  <dd6a29fc35a83b489dea63bda0370f04> /usr/lib/system/libremovefile.dylib
+0x22ec4000 - 0x22ed6fff libsystem_asl.dylib armv7  <c80449f997c8387ab227e8f94570a00e> /usr/lib/system/libsystem_asl.dylib
+0x22ed7000 - 0x22ed7fff libsystem_blocks.dylib armv7  <b4b8d5044367323a9b129f3a7d81b4e9> /usr/lib/system/libsystem_blocks.dylib
+0x22ed8000 - 0x22f3cfff libsystem_c.dylib armv7  <82aee335d0ed3cec8d9eec7ea4dcda8e> /usr/lib/system/libsystem_c.dylib
+0x22f3d000 - 0x22f3ffff libsystem_configuration.dylib armv7  <c22080856fb836de8c8f1a9b06c13c2d> /usr/lib/system/libsystem_configuration.dylib
+0x22f40000 - 0x22f43fff libsystem_containermanager.dylib armv7  <39f4c7de19e437b281d4a9ff474977bd> /usr/lib/system/libsystem_containermanager.dylib
+0x22f44000 - 0x22f45fff libsystem_coreservices.dylib armv7  <e23e6fd831bd392cb899b5e82eeef766> /usr/lib/system/libsystem_coreservices.dylib
+0x22f46000 - 0x22f57fff libsystem_coretls.dylib armv7  <ae770f4c3c6136919474e28ca31445f9> /usr/lib/system/libsystem_coretls.dylib
+0x22f58000 - 0x22f5efff libsystem_dnssd.dylib armv7  <f6058e9e29c738d1b56a213fd5cdf587> /usr/lib/system/libsystem_dnssd.dylib
+0x22f5f000 - 0x22f79fff libsystem_info.dylib armv7  <42e218d09d7b3189a58b69c0b6802046> /usr/lib/system/libsystem_info.dylib
+0x22f7a000 - 0x22f94fff libsystem_kernel.dylib armv7  <b326d8f77b7c320a8834216dad746590> /usr/lib/system/libsystem_kernel.dylib
+0x22f95000 - 0x22fb5fff libsystem_m.dylib armv7  <f9874db40ec430ffb1304d9280c95b62> /usr/lib/system/libsystem_m.dylib
+0x22fb6000 - 0x22fc8fff libsystem_malloc.dylib armv7  <22bc0ce502743a24ad89ba9f9bd23210> /usr/lib/system/libsystem_malloc.dylib
+0x22fc9000 - 0x2301cfff libsystem_network.dylib armv7  <e71dd2fc95a3314ba3449784128e0efb> /usr/lib/system/libsystem_network.dylib
+0x2301d000 - 0x23024fff libsystem_networkextension.dylib armv7  <a9380408624232edb7c6624b331182d5> /usr/lib/system/libsystem_networkextension.dylib
+0x23025000 - 0x2302cfff libsystem_notify.dylib armv7  <522c4cecd3333a6f8f8cfe55218c7c51> /usr/lib/system/libsystem_notify.dylib
+0x2302d000 - 0x23033fff libsystem_platform.dylib armv7  <79c6252e94f4306d8c997bac49e1ded8> /usr/lib/system/libsystem_platform.dylib
+0x23034000 - 0x2303bfff libsystem_pthread.dylib armv7  <2eab341fffd53acca3533ad324ccfb5b> /usr/lib/system/libsystem_pthread.dylib
+0x2303c000 - 0x2303efff libsystem_sandbox.dylib armv7  <3a9859c13f973d61955e3301e110415c> /usr/lib/system/libsystem_sandbox.dylib
+0x2303f000 - 0x2304dfff libsystem_trace.dylib armv7  <e82a6f2d873a39ad8014edeb52248157> /usr/lib/system/libsystem_trace.dylib
+0x2304e000 - 0x2304efff libunwind.dylib armv7  <a394593b9bbe3106873aceb3682cd4bd> /usr/lib/system/libunwind.dylib
+0x2304f000 - 0x2304ffff libvminterpose.dylib armv7  <98f781d5886e342e940139a995aaa97f> /usr/lib/system/libvminterpose.dylib
+0x23050000 - 0x2306efff libxpc.dylib armv7  <469babf82510319c9cc43900825dc458> /usr/lib/system/libxpc.dylib
+0x2306f000 - 0x231fcfff libicucore.A.dylib armv7  <d381758e32d83507a703cd228e74eb88> /usr/lib/libicucore.A.dylib
+0x231fd000 - 0x23209fff libz.1.dylib armv7  <f45b8e232d25324db59b2de0c905946a> /usr/lib/libz.1.dylib
+0x2320a000 - 0x23541fff CoreFoundation armv7  <88235170cbe235f280ab8c3b20bdd1ce> /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+0x23542000 - 0x2354efff libbsm.0.dylib armv7  <524609a8ee323a04a0fb962be8d816dd> /usr/lib/libbsm.0.dylib
+0x2354f000 - 0x2354ffff libenergytrace.dylib armv7  <d707d76751ad3e5280348c52def59620> /usr/lib/libenergytrace.dylib
+0x23550000 - 0x235abfff IOKit armv7  <41206d779d493c29bc045f1d76918408> /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+0x235ac000 - 0x235c8fff libMobileGestalt.dylib armv7  <f6a9faa11c763de294dcd350fd3e1b53> /usr/lib/libMobileGestalt.dylib
+0x235c9000 - 0x2367ffff libxml2.2.dylib armv7  <d409b9951562332ea104712f15173a32> /usr/lib/libxml2.2.dylib
+0x23680000 - 0x236dbfff Security armv7  <279f1786c2d93bb2848718bed602db12> /System/Library/Frameworks/Security.framework/Security
+0x236dc000 - 0x23724fff SystemConfiguration armv7  <c4645be8e1f23820a0c50d8aa0036fc8> /System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration
+0x23725000 - 0x237dcfff libsqlite3.dylib armv7  <191466f10f943213acae502ee3d48382> /usr/lib/libsqlite3.dylib
+0x237dd000 - 0x239d5fff CFNetwork armv7  <573e71ab980c34b6b2d906a3fcbd4d9b> /System/Library/Frameworks/CFNetwork.framework/CFNetwork
+0x239d6000 - 0x239e0fff libbz2.1.0.dylib armv7  <7439fad6b6a836429fa11d711213728b> /usr/lib/libbz2.1.0.dylib
+0x239e1000 - 0x239f6fff liblzma.5.dylib armv7  <8ee3facc25bd3957b49ff0b4d657e0ef> /usr/lib/liblzma.5.dylib
+0x239f7000 - 0x23a0cfff libCRFSuite.dylib armv7  <2ca4911a330736688ebd585895af032a> /usr/lib/libCRFSuite.dylib
+0x23a0d000 - 0x23a2ffff libarchive.2.dylib armv7  <e90ef3b8b0b5302b9cbed3d0840a9e0b> /usr/lib/libarchive.2.dylib
+0x23a30000 - 0x23a4bfff libextension.dylib armv7  <f3466097cca237faba733b484c0eb6b0> /usr/lib/libextension.dylib
+0x23a4c000 - 0x23a50fff liblangid.dylib armv7  <8072b6f6bab438de87ec0e930704c5dc> /usr/lib/liblangid.dylib
+0x23a51000 - 0x23c88fff Foundation armv7  <309b5a1b9bf833fa95d2d209909e783e> /System/Library/Frameworks/Foundation.framework/Foundation
+0x23c89000 - 0x23d67fff libBLAS.dylib armv7  <3b647903060439dd81b6d852b828c808> /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libBLAS.dylib
+0x23d68000 - 0x24031fff libLAPACK.dylib armv7  <76d8234bfe563de18b6a3f8c9727ef6b> /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libLAPACK.dylib
+0x24032000 - 0x2428afff vImage armv7  <b0481939c3043e19b603874339d52b73> /System/Library/Frameworks/Accelerate.framework/Frameworks/vImage.framework/vImage
+0x2428b000 - 0x2429cfff libvMisc.dylib armv7  <324e705b1dac3a809b793215d7575e88> /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libvMisc.dylib
+0x2429d000 - 0x242aefff libLinearAlgebra.dylib armv7  <dd988766e0b237f88de69b7df319f973> /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libLinearAlgebra.dylib
+0x242af000 - 0x242c3fff libSparseBLAS.dylib armv7  <828a031fc42635aa95ce451bb693f210> /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libSparseBLAS.dylib
+0x242c4000 - 0x24339fff libvDSP.dylib armv7  <81660ad7288639ab82dfd36518c90cb4> /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libvDSP.dylib
+0x2433a000 - 0x2433afff vecLib armv7  <ce714ab612c534a1b1cbd498bd851006> /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/vecLib
+0x2433b000 - 0x2433bfff Accelerate armv7  <f2de5d457ef1361c84503912a662de48> /System/Library/Frameworks/Accelerate.framework/Accelerate
+0x2433c000 - 0x247f9fff CoreGraphics armv7  <a1f5aea37c3f39e38ef81d167907d816> /System/Library/Frameworks/CoreGraphics.framework/CoreGraphics
+0x247fa000 - 0x2480bfff GraphicsServices armv7  <f0bb6156889c3f43985f7a92f37bec98> /System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices
+0x2480c000 - 0x2484bfff AppSupport armv7  <8478366c21583944bd7275dd878eb20c> /System/Library/PrivateFrameworks/AppSupport.framework/AppSupport
+0x2484c000 - 0x24907fff MobileCoreServices armv7  <ec630bf558c637559ab2e5b535292919> /System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices
+0x24908000 - 0x24951fff BaseBoard armv7  <00f328aa722931a3b06c5a0843732f16> /System/Library/PrivateFrameworks/BaseBoard.framework/BaseBoard
+0x24952000 - 0x2495bfff AssertionServices armv7  <f5bdb0c4ff12316e9d9527c9e3010d74> /System/Library/PrivateFrameworks/AssertionServices.framework/AssertionServices
+0x2495c000 - 0x2497dfff BackBoardServices armv7  <7de2f79285fb3acdadffa9e18c96c673> /System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices
+0x2497e000 - 0x24981fff MobileSystemServices armv7  <fe657fcb14f03b16ab36909ceb509565> /System/Library/PrivateFrameworks/MobileSystemServices.framework/MobileSystemServices
+0x24982000 - 0x249b3fff FrontBoardServices armv7  <d976ddcbd723319ba884037470a616e6> /System/Library/PrivateFrameworks/FrontBoardServices.framework/FrontBoardServices
+0x249b4000 - 0x249bdfff UserNotificationServices armv7  <d72021767b2a3095a2778db8be1055e4> /System/Library/PrivateFrameworks/UserNotificationServices.framework/UserNotificationServices
+0x249be000 - 0x249e4fff SpringBoardServices armv7  <6450d7693bdc3524bd750362e0bb1a08> /System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices
+0x249e5000 - 0x249f3fff MobileKeyBag armv7  <8aaa865511f93d38a0a32422ca4f8bd9> /System/Library/PrivateFrameworks/MobileKeyBag.framework/MobileKeyBag
+0x249f4000 - 0x249f9fff IOSurface armv7  <be0c566be52130009d2738cf9cf9b7d4> /System/Library/PrivateFrameworks/IOSurface.framework/IOSurface
+0x249fa000 - 0x24a05fff liblockdown.dylib armv7  <ee1f8bed602a362daea870f0473e1b7b> /usr/lib/liblockdown.dylib
+0x24a06000 - 0x24a16fff CrashReporterSupport armv7  <758bd1f065ee35aa929d889025e60dde> /System/Library/PrivateFrameworks/CrashReporterSupport.framework/CrashReporterSupport
+0x24a17000 - 0x24a19fff IOSurfaceAccelerator armv7  <86b33e2d75df3e319084298687d043ab> /System/Library/PrivateFrameworks/IOSurfaceAccelerator.framework/IOSurfaceAccelerator
+0x24a1a000 - 0x24a52fff AppleJPEG armv7  <b69488274caa3f80ab90017ff1ac2061> /System/Library/PrivateFrameworks/AppleJPEG.framework/AppleJPEG
+0x24a53000 - 0x24d20fff ImageIO armv7  <173849bc22ed33c09393ef37ee0e9334> /System/Library/Frameworks/ImageIO.framework/ImageIO
+0x24d21000 - 0x24d25fff TCC armv7  <ddb01002bf9137b8b231da07b42b2bbd> /System/Library/PrivateFrameworks/TCC.framework/TCC
+0x24d26000 - 0x24d2afff AggregateDictionary armv7  <4b79b155c9853dc2b81c41700f9743fc> /System/Library/PrivateFrameworks/AggregateDictionary.framework/AggregateDictionary
+0x24d2b000 - 0x24d36fff PowerLog armv7  <fe75364bc9dd3948a1b09db11656513f> /System/Library/PrivateFrameworks/PowerLog.framework/PowerLog
+0x24d37000 - 0x24d8efff libTelephonyUtilDynamic.dylib armv7  <798c0fa46206306dbe1d28ede5acae3c> /usr/lib/libTelephonyUtilDynamic.dylib
+0x24d8f000 - 0x24da0fff CommonUtilities armv7  <d67f3f99c5083bdcbfc13a5d0110a8c1> /System/Library/PrivateFrameworks/CommonUtilities.framework/CommonUtilities
+0x24da1000 - 0x24db3fff libcompression.dylib armv7  <f47b77be074a367082e6621df7874adf> /usr/lib/libcompression.dylib
+0x24db4000 - 0x24fecfff CoreData armv7  <8b0f949bbe703636b4c51a75c3920025> /System/Library/Frameworks/CoreData.framework/CoreData
+0x24fed000 - 0x24ff0fff libCoreVMClient.dylib armv7  <2b45452691c232ecb0517a978667e2d7> /System/Library/Frameworks/OpenGLES.framework/libCoreVMClient.dylib
+0x24ff1000 - 0x24ff5fff IOAccelerator armv7  <92d1d215dcab309b8add24ea9f6bc39b> /System/Library/PrivateFrameworks/IOAccelerator.framework/IOAccelerator
+0x24ff6000 - 0x24ff6fff libCVMSPluginSupport.dylib armv7  <d4811e0f17db347f975f58e95b64a5d1> /System/Library/Frameworks/OpenGLES.framework/libCVMSPluginSupport.dylib
+0x24ff7000 - 0x24ff9fff libCoreFSCache.dylib armv7  <f1fd4e0ce0d33dc9bccd9a11a878e71d> /System/Library/Frameworks/OpenGLES.framework/libCoreFSCache.dylib
+0x24ffa000 - 0x25037fff libGLImage.dylib armv7  <95a4c5f889d83813b79250ea4ae63b81> /System/Library/Frameworks/OpenGLES.framework/libGLImage.dylib
+0x25038000 - 0x25040fff libGFXShared.dylib armv7  <67e8a19ced973d56869643d0b33ef3c9> /System/Library/Frameworks/OpenGLES.framework/libGFXShared.dylib
+0x25041000 - 0x25047fff IOMobileFramebuffer armv7  <6ba3919c45d33789932bf63d5f149dc1> /System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/IOMobileFramebuffer
+0x25048000 - 0x25048fff libmetal_timestamp.dylib armv7  <c9ac3b99aba734679d9708fc2fe92f17> /System/Library/PrivateFrameworks/GPUCompiler.framework/libmetal_timestamp.dylib
+0x25049000 - 0x25088fff Metal armv7  <b4ca99dd28ef30e88d8888c703803f3a> /System/Library/Frameworks/Metal.framework/Metal
+0x25089000 - 0x25091fff OpenGLES armv7  <7ce3ef00504a3af8ad9935aaa4ce9221> /System/Library/Frameworks/OpenGLES.framework/OpenGLES
+0x25092000 - 0x250abfff CoreVideo armv7  <5d715978310c3de5b1c16afe1250b2b0> /System/Library/Frameworks/CoreVideo.framework/CoreVideo
+0x250ac000 - 0x250aefff OAuth armv7  <6aab365d245d3035b59da1ea5428f249> /System/Library/PrivateFrameworks/OAuth.framework/OAuth
+0x250af000 - 0x250dffff Accounts armv7  <c83b4c146af232599e963363970bd248> /System/Library/Frameworks/Accounts.framework/Accounts
+0x250e0000 - 0x251cdfff libiconv.2.dylib armv7  <128e8025b7ac3ce39bac331c8ff7ba71> /usr/lib/libiconv.2.dylib
+0x251ce000 - 0x2527ffff CoreAudio armv7  <2806e7f7057e3347b8ef67e2145d4cf4> /System/Library/Frameworks/CoreAudio.framework/CoreAudio
+0x25280000 - 0x25283fff UserFS armv7  <dacd455b700d3af484d818fb28be3699> /System/Library/PrivateFrameworks/UserFS.framework/UserFS
+0x25284000 - 0x25348fff CoreMedia armv7  <fa6be696b20330f29b72d4de3df053cb> /System/Library/Frameworks/CoreMedia.framework/CoreMedia
+0x25349000 - 0x25350fff libcupolicy.dylib armv7  <3133e9403f4a34868eea9feb25dea46b> /usr/lib/libcupolicy.dylib
+0x25351000 - 0x253b1fff CoreTelephony armv7  <e54779cba4d53cfbb48e548d291b9a3a> /System/Library/Frameworks/CoreTelephony.framework/CoreTelephony
+0x253b2000 - 0x25489fff libFontParser.dylib armv7  <75e7a9e7f5d63e229f4eb776970003f9> /System/Library/PrivateFrameworks/FontServices.framework/libFontParser.dylib
+0x2548a000 - 0x254f9fff VideoToolbox armv7  <9fdd4ee852c534a6aa4a66416608e744> /System/Library/Frameworks/VideoToolbox.framework/VideoToolbox
+0x254fa000 - 0x254fafff FontServices armv7  <e038eb173eec3348bcbc333bf294754b> /System/Library/PrivateFrameworks/FontServices.framework/FontServices
+0x254fb000 - 0x255eafff CoreText armv7  <6191ab0a137535e9aeee9848c698cd76> /System/Library/Frameworks/CoreText.framework/CoreText
+0x255eb000 - 0x255fafff ProtocolBuffer armv7  <a1cc39d8f5db398cb9b354e4ddce36ba> /System/Library/PrivateFrameworks/ProtocolBuffer.framework/ProtocolBuffer
+0x255fb000 - 0x25623fff PersistentConnection armv7  <c1c3f1660d8a30f9a172a78c7624e9b7> /System/Library/PrivateFrameworks/PersistentConnection.framework/PersistentConnection
+0x25624000 - 0x25629fff DataMigration armv7  <7ea7650ec28c3286b7072491e682b4db> /System/Library/PrivateFrameworks/DataMigration.framework/DataMigration
+0x2562a000 - 0x25904fff AudioToolbox armv7  <56a8d1b1b32e3b39acf786a8c4bcbff0> /System/Library/Frameworks/AudioToolbox.framework/AudioToolbox
+0x25905000 - 0x25a84fff QuartzCore armv7  <0b9f5cf5c1f0343e8f617362895f963d> /System/Library/Frameworks/QuartzCore.framework/QuartzCore
+0x25a85000 - 0x25a8efff Netrb armv7  <2679bbf72a693acabb533d50858b891a> /System/Library/PrivateFrameworks/Netrb.framework/Netrb
+0x25a8f000 - 0x25a9cfff libcmph.dylib armv7  <7543b1e5874f33948bb0734b1698cd68> /usr/lib/libcmph.dylib
+0x25a9d000 - 0x25ab7fff libmis.dylib armv7  <d2c76826f545362c9a26d2e730ee67ad> /usr/lib/libmis.dylib
+0x25ab8000 - 0x25b26fff LanguageModeling armv7  <25a862a815f5396a99ab550ab1dfa893> /System/Library/PrivateFrameworks/LanguageModeling.framework/LanguageModeling
+0x25b27000 - 0x25becfff ManagedConfiguration armv7  <43a9910bcd023eada63773ae2a3352c1> /System/Library/PrivateFrameworks/ManagedConfiguration.framework/ManagedConfiguration
+0x25bed000 - 0x25c01fff libmarisa.dylib armv7  <1c5889466c2139c09961fc9045810614> /usr/lib/libmarisa.dylib
+0x25c02000 - 0x25ca1fff ProofReader armv7  <984451837b833eafa45730d01d439aab> /System/Library/PrivateFrameworks/ProofReader.framework/ProofReader
+0x25ca2000 - 0x25caafff MediaAccessibility armv7  <8ea0134cb0c23f9abd52f69b577150fa> /System/Library/Frameworks/MediaAccessibility.framework/MediaAccessibility
+0x25cab000 - 0x25cb8fff MobileAsset armv7  <6848bfb386343bceba3b98a4a02154b3> /System/Library/PrivateFrameworks/MobileAsset.framework/MobileAsset
+0x25cb9000 - 0x25d14fff ColorSync armv7  <457e36abc1ba3d70ab862db452ec800f> /System/Library/PrivateFrameworks/ColorSync.framework/ColorSync
+0x25d15000 - 0x25d5dfff MetalPerformanceShaders armv7  <2cac46f639fe3ac193df6e7c81aee320> /System/Library/Frameworks/MetalPerformanceShaders.framework/MetalPerformanceShaders
+0x25d5e000 - 0x26182fff FaceCore armv7  <7a32afb36c8532a69104c0f368bd23d1> /System/Library/PrivateFrameworks/FaceCore.framework/FaceCore
+0x26183000 - 0x261f1fff Quagga armv7  <fe49eb1ba8c430e39877a852b85de2fa> /System/Library/PrivateFrameworks/Quagga.framework/Quagga
+0x261f2000 - 0x2637efff CoreImage armv7  <06889f7b9778399987f465a7e5a47f5a> /System/Library/Frameworks/CoreImage.framework/CoreImage
+0x2637f000 - 0x263adfff TextInput armv7  <5779f38dc44436e794d9273b16052938> /System/Library/PrivateFrameworks/TextInput.framework/TextInput
+0x263ae000 - 0x263bafff libAccessibility.dylib armv7  <5db80cceb40d326894f553fbb732b1fd> /usr/lib/libAccessibility.dylib
+0x263c3000 - 0x267c8fff JavaScriptCore armv7  <1364fb2e60b33bb1bcfe92f6e88b569f> /System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+0x267c9000 - 0x26988fff StoreServices armv7  <ca98deafca7533b7b7f70365d2adfedf> /System/Library/PrivateFrameworks/StoreServices.framework/StoreServices
+0x26989000 - 0x275a0fff WebCore armv7  <f58010d51abb3be89bac39a3737c3927> /System/Library/PrivateFrameworks/WebCore.framework/WebCore
+0x275a1000 - 0x275c3fff libxslt.1.dylib armv7  <78e0009dace23380836efbda1c04c4dc> /usr/lib/libxslt.1.dylib
+0x275c4000 - 0x2768ffff WebKitLegacy armv7  <f2df2d84be7a3a24850ada6cecc37854> /System/Library/PrivateFrameworks/WebKitLegacy.framework/WebKitLegacy
+0x27690000 - 0x27734fff CoreUI armv7  <2f2ad16559793385ac5311aa963b1e99> /System/Library/PrivateFrameworks/CoreUI.framework/CoreUI
+0x27735000 - 0x27754fff DictionaryServices armv7  <01ad9b82fc3a31f49b65a23624a36b8a> /System/Library/PrivateFrameworks/DictionaryServices.framework/DictionaryServices
+0x27755000 - 0x27755fff HangTracer armv7  <d280f894fda431deac8cc91be950c0bf> /System/Library/PrivateFrameworks/HangTracer.framework/HangTracer
+0x27756000 - 0x277a2fff PhysicsKit armv7  <2e88471e361435aea858a3bc5eca4be8> /System/Library/PrivateFrameworks/PhysicsKit.framework/PhysicsKit
+0x277a3000 - 0x2786afff UIFoundation armv7  <824195f3610c3361a2187aec5497c470> /System/Library/PrivateFrameworks/UIFoundation.framework/UIFoundation
+0x2786b000 - 0x283fefff UIKit armv7  <c20dd2735c9934ecb997d107e8abe187> /System/Library/Frameworks/UIKit.framework/UIKit
+0x283ff000 - 0x2841efff CoreBluetooth armv7  <5e71b8eea7b23de3a61cd4605ad70231> /System/Library/Frameworks/CoreBluetooth.framework/CoreBluetooth
+0x2841f000 - 0x28441fff DataAccessExpress armv7  <cf56e1435e983c7791ec8279143d86bd> /System/Library/PrivateFrameworks/DataAccessExpress.framework/DataAccessExpress
+0x28442000 - 0x28459fff NetworkStatistics armv7  <0d93e432a73c3a259f3bc5961cbfffae> /System/Library/PrivateFrameworks/NetworkStatistics.framework/NetworkStatistics
+0x2845a000 - 0x284c6fff AddressBook armv7  <3910e5ee4a14306284d430692754fae9> /System/Library/Frameworks/AddressBook.framework/AddressBook
+0x284c7000 - 0x285c8fff CoreMotion armv7  <636978a8147e36b8bd7932c180c61c5d> /System/Library/Frameworks/CoreMotion.framework/CoreMotion
+0x285c9000 - 0x285d7fff CacheDelete armv7  <53ae831acf9b303d90581756cc522fd7> /System/Library/PrivateFrameworks/CacheDelete.framework/CacheDelete
+0x285d8000 - 0x285e2fff CoreAUC armv7  <e75ef28383e13b6db04340f0a52cb896> /System/Library/PrivateFrameworks/CoreAUC.framework/CoreAUC
+0x285e3000 - 0x28962fff MediaToolbox armv7  <7d64c69205d23b44bbee6d92d75f7d6e> /System/Library/Frameworks/MediaToolbox.framework/MediaToolbox
+0x28963000 - 0x28ac5fff Celestial armv7  <f598d010e77b37978aee4ab3d040bb4c> /System/Library/PrivateFrameworks/Celestial.framework/Celestial
+0x28ac6000 - 0x28ad2fff IntlPreferences armv7  <22176a29136630d9a2b62b346089796e> /System/Library/PrivateFrameworks/IntlPreferences.framework/IntlPreferences
+0x28ad3000 - 0x28ad5fff CoreDuetDebugLogging armv7  <b1f4c41cfc833848aa270be9efe77e03> /System/Library/PrivateFrameworks/CoreDuetDebugLogging.framework/CoreDuetDebugLogging
+0x28ad6000 - 0x28ae8fff CoreDuetDaemonProtocol armv7  <3041de0bc62632e19c39f0d3aa31845d> /System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol
+0x28ae9000 - 0x28b89fff CoreDuet armv7  <692e92de76c93fe2abc4ca10bc1f647c> /System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+0x28b8a000 - 0x28b8bfff BTLEAudioController armv7  <9f46fa999b7834c9aab8f6603c1e7c86> /System/Library/PrivateFrameworks/BTLEAudioController.framework/BTLEAudioController
+0x28b8c000 - 0x28bfffff libAVFAudio.dylib armv7  <c88c61e26cf63053882227d3913e64f1> /System/Library/Frameworks/AVFoundation.framework/libAVFAudio.dylib
+0x28c00000 - 0x28d6dfff AVFoundation armv7  <71d1da43e1d73bc69596c63697b10b8b> /System/Library/Frameworks/AVFoundation.framework/AVFoundation
+0x28d6e000 - 0x28d95fff libtidy.A.dylib armv7  <b1cf6a6af9f03a43b788514aabc6192a> /usr/lib/libtidy.A.dylib
+0x28d96000 - 0x28e00fff IMFoundation armv7  <17f30620b5ea3c3e8fd2c83021c5340a> /System/Library/PrivateFrameworks/IMFoundation.framework/IMFoundation
+0x28e01000 - 0x29247fff GeoServices armv7  <40f4870115f5356c8c00f16c1fd51f37> /System/Library/PrivateFrameworks/GeoServices.framework/GeoServices
+0x29248000 - 0x29249fff DiagnosticLogCollection armv7  <663a3ae44a5e330d8754238116cc858d> /System/Library/PrivateFrameworks/DiagnosticLogCollection.framework/DiagnosticLogCollection
+0x2924a000 - 0x2924bfff Marco armv7  <c2759f8740453ea6a3e45d034ef1bdee> /System/Library/PrivateFrameworks/Marco.framework/Marco
+0x2924c000 - 0x292b3fff CoreLocation armv7  <26c75166f67c302f8d524369459f4a3d> /System/Library/Frameworks/CoreLocation.framework/CoreLocation
+0x292b4000 - 0x292b8fff ConstantClasses armv7  <26c7e52ce7b5346c94d3e01bd124502c> /System/Library/PrivateFrameworks/ConstantClasses.framework/ConstantClasses
+0x292b9000 - 0x292c2fff libChineseTokenizer.dylib armv7  <68403f48f85c316a84f7ca446ca54bbe> /usr/lib/libChineseTokenizer.dylib
+0x292c3000 - 0x2950dfff libmecabra.dylib armv7  <3b1c78cf11db3540b6b6d1d38e442a79> /usr/lib/libmecabra.dylib
+0x2950e000 - 0x29540fff IDSFoundation armv7  <c06f997de72c30adbb4b40f3734da016> /System/Library/PrivateFrameworks/IDSFoundation.framework/IDSFoundation
+0x29541000 - 0x295b4fff IDS armv7  <e131caf5f93e3dca943158b0d4c61f47> /System/Library/PrivateFrameworks/IDS.framework/IDS
+0x295b5000 - 0x295cdfff MediaServices armv7  <b06347f54a263805a86fc88641e21058> /System/Library/PrivateFrameworks/MediaServices.framework/MediaServices
+0x295ce000 - 0x295effff AuthKit armv7  <6e556b91cbca3c478b2023f0db43effd> /System/Library/PrivateFrameworks/AuthKit.framework/AuthKit
+0x295f0000 - 0x295f3fff libheimdal-asn1.dylib armv7  <04fb61f676673fd5b92fcaf45c6697dc> /usr/lib/libheimdal-asn1.dylib
+0x295f4000 - 0x2967cfff MediaRemote armv7  <d4328a8ffb3d3833b92f78bd23d1825f> /System/Library/PrivateFrameworks/MediaRemote.framework/MediaRemote
+0x2967d000 - 0x29780fff MobileSpotlightIndex armv7  <a94f9c628cab3a4e96370080a168101f> /System/Library/PrivateFrameworks/MobileSpotlightIndex.framework/MobileSpotlightIndex
+0x29781000 - 0x29799fff PlugInKit armv7  <0baa719097083bab8828dafd00d7d0ec> /System/Library/PrivateFrameworks/PlugInKit.framework/PlugInKit
+0x2979a000 - 0x297bafff ProtectedCloudStorage armv7  <b1091ee8880c3f26b35220883abe6df1> /System/Library/PrivateFrameworks/ProtectedCloudStorage.framework/ProtectedCloudStorage
+0x297bb000 - 0x297d0fff libresolv.9.dylib armv7  <3d9922bfb1ca3b489ecc6708bd726e78> /usr/lib/libresolv.9.dylib
+0x297d1000 - 0x297e4fff ApplePushService armv7  <8723039edad434d2b2aade65d4face6e> /System/Library/PrivateFrameworks/ApplePushService.framework/ApplePushService
+0x297e5000 - 0x29808fff ContactsFoundation armv7  <a288dcd3001338e99ce82a2bdd983672> /System/Library/PrivateFrameworks/ContactsFoundation.framework/ContactsFoundation
+0x29809000 - 0x2980dfff ParsecSubscriptionServiceSupport armv7  <92160622d6f737b4a0365b6c2f9a988a> /System/Library/PrivateFrameworks/ParsecSubscriptionServiceSupport.framework/ParsecSubscriptionServiceSupport
+0x2980e000 - 0x29889fff Contacts armv7  <337e75931a09364c99743bf04232b1c3> /System/Library/Frameworks/Contacts.framework/Contacts
+0x2988a000 - 0x298c1fff CoreSpotlight armv7  <f7be367aa0e03598a040b47a064ed36c> /System/Library/Frameworks/CoreSpotlight.framework/CoreSpotlight
+0x298c2000 - 0x298dffff vCard armv7  <1823bcd3666030a8a125aa041a53bb5c> /System/Library/PrivateFrameworks/vCard.framework/vCard
+0x298e0000 - 0x29900fff VoiceServices armv7  <9dac8ed080303a5fa7bfa8a79c2a59b4> /System/Library/PrivateFrameworks/VoiceServices.framework/VoiceServices
+0x29901000 - 0x29944fff SAObjects armv7  <4189bc6040fc3b35aa4f8968f87994e5> /System/Library/PrivateFrameworks/SAObjects.framework/SAObjects
+0x29945000 - 0x29947fff CommonAuth armv7  <ef9e8cd9e62d36e0867f597cc719ff2b> /System/Library/PrivateFrameworks/CommonAuth.framework/CommonAuth
+0x29948000 - 0x2999cfff Heimdal armv7  <71658d05c4933224a2da2c752eae2ad4> /System/Library/PrivateFrameworks/Heimdal.framework/Heimdal
+0x2999d000 - 0x299bdfff GSS armv7  <2059afd7dc273df2a6162a6cf671c576> /System/Library/Frameworks/GSS.framework/GSS
+0x299be000 - 0x29a0cfff AssistantServices armv7  <31f02be2e9f83bd1ae3493f8b8e5f6ae> /System/Library/PrivateFrameworks/AssistantServices.framework/AssistantServices
+0x29a0d000 - 0x29a15fff FMCoreLite armv7  <767fa8f1605f3aa6b836d280b601608f> /System/Library/PrivateFrameworks/FMCoreLite.framework/FMCoreLite
+0x29a16000 - 0x29a19fff MessageSupport armv7  <76826157d32531158f2d44dd37b655de> /System/Library/PrivateFrameworks/MessageSupport.framework/MessageSupport
+0x29a1a000 - 0x29a5afff MIME armv7  <df86b75f60ca30b794bdf5cb63ed2736> /System/Library/PrivateFrameworks/MIME.framework/MIME
+0x29a5b000 - 0x29a60fff AOSNotification armv7  <f917d58b5754386098dbb21fbb9c4388> /System/Library/PrivateFrameworks/AOSNotification.framework/AOSNotification
+0x29a61000 - 0x29abbfff AccountsDaemon armv7  <d183094acb9f337587a14299ae51625c> /System/Library/PrivateFrameworks/AccountsDaemon.framework/AccountsDaemon
+0x29abc000 - 0x29ad9fff AppleIDSSOAuthentication armv7  <f353046f873931af92cb64cea789af81> /System/Library/PrivateFrameworks/AppleIDSSOAuthentication.framework/AppleIDSSOAuthentication
+0x29ada000 - 0x29ae8fff MailServices armv7  <a20960d220243ad39188eb8b918bdc48> /System/Library/PrivateFrameworks/MailServices.framework/MailServices
+0x29ae9000 - 0x29b42fff AppleAccount armv7  <db7189d357ac3dcfaf461f968081bd33> /System/Library/PrivateFrameworks/AppleAccount.framework/AppleAccount
+0x29b43000 - 0x29b47fff CommunicationsFilter armv7  <7a8e3aef7df13584afd6e0b54ea142f3> /System/Library/PrivateFrameworks/CommunicationsFilter.framework/CommunicationsFilter
+0x29b48000 - 0x29b6afff ChunkingLibrary armv7  <b5e2778cf9ec3dc9971b26453a7b7b56> /System/Library/PrivateFrameworks/ChunkingLibrary.framework/ChunkingLibrary
+0x29b6b000 - 0x29b73fff CaptiveNetwork armv7  <a74a26432e2f3896b0a5a4380a96c6b2> /System/Library/PrivateFrameworks/CaptiveNetwork.framework/CaptiveNetwork
+0x29b74000 - 0x29b93fff EAP8021X armv7  <c7d27777b0513b46a8cb50f6b64b35a1> /System/Library/PrivateFrameworks/EAP8021X.framework/EAP8021X
+0x29b94000 - 0x29b98fff AssetCacheServices armv7  <29dac9bc4b953d9d83cffc0628a2d8a8> /System/Library/PrivateFrameworks/AssetCacheServices.framework/AssetCacheServices
+0x29b99000 - 0x29c00fff MMCS armv7  <840e13b28cdd33df973e2bf07940e8fa> /System/Library/PrivateFrameworks/MMCS.framework/MMCS
+0x29c01000 - 0x29c0efff MobileWiFi armv7  <0efa1ca46dea35f9bdc89b12994f1d7f> /System/Library/PrivateFrameworks/MobileWiFi.framework/MobileWiFi
+0x29c0f000 - 0x29c4bfff ContentIndex armv7  <f8c01838b8183d909fd06e39113ebf17> /System/Library/PrivateFrameworks/ContentIndex.framework/ContentIndex
+0x29c4c000 - 0x29c56fff MobileIcons armv7  <26dcba2e6df8391cbefdfafec1eeed88> /System/Library/PrivateFrameworks/MobileIcons.framework/MobileIcons
+0x29c57000 - 0x29c60fff MobileBluetooth armv7  <41944aed1e85384393f76a51c9ec4f70> /System/Library/PrivateFrameworks/MobileBluetooth.framework/MobileBluetooth
+0x29c61000 - 0x29c90fff NanoRegistry armv7  <43824fed4a9f369a9fc482b73a10b86b> /System/Library/PrivateFrameworks/NanoRegistry.framework/NanoRegistry
+0x29c91000 - 0x29c97fff BluetoothManager armv7  <2337924ce36b38be9127b8370c41b62d> /System/Library/PrivateFrameworks/BluetoothManager.framework/BluetoothManager
+0x29c98000 - 0x29cbffff Bom armv7  <62b46c4dc6c33049a9a218eef8243c42> /System/Library/PrivateFrameworks/Bom.framework/Bom
+0x29cc0000 - 0x29cc5fff CertUI armv7  <8618d87366fa37799cf2ab8948207a06> /System/Library/PrivateFrameworks/CertUI.framework/CertUI
+0x29cc6000 - 0x29cfafff FTServices armv7  <9879708b7dad36fb97f703e504f8f237> /System/Library/PrivateFrameworks/FTServices.framework/FTServices
+0x29cfb000 - 0x29d50fff CoreDAV armv7  <643284e8273b3f498f0c30e49febe662> /System/Library/PrivateFrameworks/CoreDAV.framework/CoreDAV
+0x29d51000 - 0x29d5afff BaseBoardUI armv7  <52064db519d531f382c308d97e14da87> /System/Library/PrivateFrameworks/BaseBoardUI.framework/BaseBoardUI
+0x29d6b000 - 0x29e17fff CorePDF armv7  <b73ba7073d1a31c9844440119dccf7c3> /System/Library/PrivateFrameworks/CorePDF.framework/CorePDF
+0x29e18000 - 0x29e44fff iCalendar armv7  <72841aaa214f3bccb1142c8f88a9eea0> /System/Library/PrivateFrameworks/iCalendar.framework/iCalendar
+0x29e45000 - 0x29e4dfff libtzupdate.dylib armv7  <131d44bb205d3ce2b325fab73bcbf761> /usr/lib/libtzupdate.dylib
+0x29e4e000 - 0x29e91fff CalendarFoundation armv7  <6b6350a875413e5a82d271c865ec8108> /System/Library/PrivateFrameworks/CalendarFoundation.framework/CalendarFoundation
+0x29e92000 - 0x29e97fff IncomingCallFilter armv7  <4d67064638c63c478a52919f4dff0861> /System/Library/PrivateFrameworks/IncomingCallFilter.framework/IncomingCallFilter
+0x29e98000 - 0x29f65fff Preferences armv7  <aa07f95794eb387cbd7f867aba230b09> /System/Library/PrivateFrameworks/Preferences.framework/Preferences
+0x29f66000 - 0x29fd3fff CalendarDatabase armv7  <15dafdc519943c968d8af9b948ac8ce6> /System/Library/PrivateFrameworks/CalendarDatabase.framework/CalendarDatabase
+0x29fd4000 - 0x2a005fff CalendarDaemon armv7  <18003bfdd47b30d68c3b480df9ab5a9e> /System/Library/PrivateFrameworks/CalendarDaemon.framework/CalendarDaemon
+0x2a006000 - 0x2a08ffff EventKit armv7  <f3c95ee6f3313b43802e0b48c33e5fc5> /System/Library/Frameworks/EventKit.framework/EventKit
+0x2a090000 - 0x2a2e9fff WebKit armv7  <3109afaf33b63912b58fe27cc359c189> /System/Library/Frameworks/WebKit.framework/WebKit
+0x2a2ea000 - 0x2a31efff WebBookmarks armv7  <be493adfa3df3fc9bcfdfa13c7d6f76f> /System/Library/PrivateFrameworks/WebBookmarks.framework/WebBookmarks
+0x2a31f000 - 0x2a407fff ContactsUI armv7  <6aa9018a733539fd940a359b5c7fe147> /System/Library/Frameworks/ContactsUI.framework/ContactsUI
+0x2a408000 - 0x2a7cbfff ModelIO armv7  <1855c9aa20853b2fa41b50e192300a96> /System/Library/Frameworks/ModelIO.framework/ModelIO
+0x2a7cc000 - 0x2a7d1fff DAAPKit armv7  <528855afb53b3d309c860c26c7230b08> /System/Library/PrivateFrameworks/DAAPKit.framework/DAAPKit
+0x2a7d2000 - 0x2a843fff CoreSymbolication armv7  <2f89d7a7d4123951aff3ddbd644c7cb0> /System/Library/PrivateFrameworks/CoreSymbolication.framework/CoreSymbolication
+0x2a844000 - 0x2a8a0fff TelephonyUtilities armv7  <05bfd0f9018436d48bc3ecacab40dd93> /System/Library/PrivateFrameworks/TelephonyUtilities.framework/TelephonyUtilities
+0x2a8a1000 - 0x2a8cefff GLKit armv7  <5542fd57ae113486bb0c4664a17f540b> /System/Library/Frameworks/GLKit.framework/GLKit
+0x2a8cf000 - 0x2aae1fff MusicLibrary armv7  <2f34aedee97d3a48903dbe5c14f1f6b8> /System/Library/PrivateFrameworks/MusicLibrary.framework/MusicLibrary
+0x2aae2000 - 0x2ab1bfff Notes armv7  <6f2934e71c6b3566a796a5baf9de556e> /System/Library/PrivateFrameworks/Notes.framework/Notes
+0x2ab1c000 - 0x2abe6fff AddressBookUI armv7  <dc7ee7879d6630d6a37144aa8770072b> /System/Library/Frameworks/AddressBookUI.framework/AddressBookUI
+0x2abe7000 - 0x2ac8dfff CloudKit armv7  <61d78cbaadf93a42b073f2a78e18e731> /System/Library/Frameworks/CloudKit.framework/CloudKit
+0x2ac8e000 - 0x2acd0fff iTunesStore armv7  <e081e944b02c3111b16410e781f2fb4e> /System/Library/PrivateFrameworks/iTunesStore.framework/iTunesStore
+0x2ad9f000 - 0x2ade7fff DataAccess armv7  <d4a517c1424c3c908b37da6aa82a6557> /System/Library/PrivateFrameworks/DataAccess.framework/DataAccess
+0x2ae0b000 - 0x2ae94fff HomeSharing armv7  <8762cb1f3e29317c9f85d19b71dd4f61> /System/Library/PrivateFrameworks/HomeSharing.framework/HomeSharing
+0x2afeb000 - 0x2b227fff MediaPlayer armv7  <ab8991314e383e4c8f8324a5351941d9> /System/Library/Frameworks/MediaPlayer.framework/MediaPlayer
+0x2b306000 - 0x2b30cfff CoreTime armv7  <5fd2045bb20631848447a934ba6322f7> /System/Library/PrivateFrameworks/CoreTime.framework/CoreTime
+0x2b647000 - 0x2b679fff PrototypeTools armv7  <8138402cf01e39679241cd0b8eeaeb97> /System/Library/PrivateFrameworks/PrototypeTools.framework/PrototypeTools
+0x2b67a000 - 0x2b6ddfff libprotobuf.dylib armv7  <f9038f00f30539e991dc6f778d9ad0a6> /usr/lib/libprotobuf.dylib
+0x2b6de000 - 0x2b6fffff ScreenReaderCore armv7  <dd94dc4b8eed3736be227b95c60c1f8f> /System/Library/PrivateFrameworks/ScreenReaderCore.framework/ScreenReaderCore
+0x2b700000 - 0x2b774fff BulletinBoard armv7  <f5c72837226537c69638510cb2089a2d> /System/Library/PrivateFrameworks/BulletinBoard.framework/BulletinBoard
+0x2b775000 - 0x2b775fff MobileObliteration armv7  <967aa70f234c356fa65bc764060e9b7a> /System/Library/PrivateFrameworks/MobileObliteration.framework/MobileObliteration
+0x2b776000 - 0x2b78bfff TextToSpeech armv7  <12d6be82f63b32ffb4082593f76ff7ae> /System/Library/PrivateFrameworks/TextToSpeech.framework/TextToSpeech
+0x2b78c000 - 0x2b7e3fff SpringBoardFoundation armv7  <b3d6e7e7e04d3dc992a84e4d01ec6770> /System/Library/PrivateFrameworks/SpringBoardFoundation.framework/SpringBoardFoundation
+0x2b7e4000 - 0x2b7e5fff libAXSafeCategoryBundle.dylib armv7  <60190996446838f39cc8f4c4fcd9c089> /usr/lib/libAXSafeCategoryBundle.dylib
+0x2b7e6000 - 0x2b7edfff libAXSpeechManager.dylib armv7  <a1e978d8843f3dd1b075886d4dd16501> /usr/lib/libAXSpeechManager.dylib
+0x2b7ee000 - 0x2b869fff AccessibilityUtilities armv7  <05c25db5e5243770b1bae1a314f20625> /System/Library/PrivateFrameworks/AccessibilityUtilities.framework/AccessibilityUtilities
+0x2b86a000 - 0x2b978fff Message armv7  <525072b19dac365298795238c4768877> /System/Library/PrivateFrameworks/Message.framework/Message
+0x2b979000 - 0x2b991fff CertInfo armv7  <876abb360ead3323a44a2ab067fe3dc1> /System/Library/PrivateFrameworks/CertInfo.framework/CertInfo
+0x2b992000 - 0x2b9d2fff TelephonyUI armv7  <c719599ecce934f3a397b02dbc291913> /System/Library/PrivateFrameworks/TelephonyUI.framework/TelephonyUI
+0x2b9d3000 - 0x2b9f1fff ToneLibrary armv7  <17fc485022a1322f8ec67352ae9d6cc1> /System/Library/PrivateFrameworks/ToneLibrary.framework/ToneLibrary
+0x2b9f2000 - 0x2ba15fff libAWDSupportConfig.dylib armv7  <dce54992e8cf38c38ef4ee6257979aba> /usr/lib/libAWDSupportConfig.dylib
+0x2ba16000 - 0x2ba3afff AccountsUI armv7  <cf399e8ab4c3333db54afae098dcdd52> /System/Library/PrivateFrameworks/AccountsUI.framework/AccountsUI
+0x2ba3b000 - 0x2ba55fff DataDetectorsCore armv7  <e0b45cd7a3b53a8fa88c1f0d7df41699> /System/Library/PrivateFrameworks/DataDetectorsCore.framework/DataDetectorsCore
+0x2ba56000 - 0x2ba60fff NotificationsUI armv7  <b99e4798a08631fa8ca456b85cc80274> /System/Library/PrivateFrameworks/NotificationsUI.framework/NotificationsUI
+0x2ba61000 - 0x2ba65fff ProgressUI armv7  <271d58fe4c5f37e7802a3c0b40a0e7f9> /System/Library/PrivateFrameworks/ProgressUI.framework/ProgressUI
+0x2ba66000 - 0x2bcf2fff libAWDSupportFramework.dylib armv7  <663690a132fd398b81a7f538362089e4> /usr/lib/libAWDSupportFramework.dylib
+0x2bcf3000 - 0x2bcf6fff libAWDSupportInfo.dylib armv7  <56a9432ad0ab355f87b04eacfb52449d> /usr/lib/libAWDSupportInfo.dylib
+0x2bcf7000 - 0x2bd29fff SpringBoardUIServices armv7  <4e66da14546d368f81482c49cc80bd19> /System/Library/PrivateFrameworks/SpringBoardUIServices.framework/SpringBoardUIServices
+0x2bd2a000 - 0x2bd5afff WirelessDiagnostics armv7  <84c5d44e8e6d3d0d91c378d929c9a62d> /System/Library/PrivateFrameworks/WirelessDiagnostics.framework/WirelessDiagnostics
+0x2be50000 - 0x2be99fff RemoteUI armv7  <5dacd3318a2b3a29bf3f5909412cf213> /System/Library/PrivateFrameworks/RemoteUI.framework/RemoteUI
+0x2be9a000 - 0x2beb0fff GenerationalStorage armv7  <d38fe0e2603036639badc2320d3fe7a5> /System/Library/PrivateFrameworks/GenerationalStorage.framework/GenerationalStorage
+0x2beb1000 - 0x2bebbfff CoreRecents armv7  <81b4a693512c3ce5a6399d50a885c6df> /System/Library/PrivateFrameworks/CoreRecents.framework/CoreRecents
+0x2bf75000 - 0x2bf8efff SpringBoardUI armv7  <a9f6149f08e433dfad4d152a7a5d148b> /System/Library/PrivateFrameworks/SpringBoardUI.framework/SpringBoardUI
+0x2bf8f000 - 0x2c56ffff VectorKit armv7  <b1642a7b9e783a52a094c4d5647fdd82> /System/Library/PrivateFrameworks/VectorKit.framework/VectorKit
+0x2c570000 - 0x2c6effff MapKit armv7  <73a2505fac5d3bbda279d120fcb5e3cf> /System/Library/Frameworks/MapKit.framework/MapKit
+0x2c6f0000 - 0x2c708fff AuthKitUI armv7  <6838dffb3c343ba2a46c2abc4294fb8d> /System/Library/PrivateFrameworks/AuthKitUI.framework/AuthKitUI
+0x2c709000 - 0x2c70bfff FTClientServices armv7  <4a2e6b265c2e39038aa06338e9d52f87> /System/Library/PrivateFrameworks/FTClientServices.framework/FTClientServices
+0x2c70c000 - 0x2c719fff QuickLookThumbnailing armv7  <5f73bbddcbe93c4095b2a22574fdf16a> /System/Library/PrivateFrameworks/QuickLookThumbnailing.framework/QuickLookThumbnailing
+0x2c7c2000 - 0x2c814fff QuickLook armv7  <ee76850ad61031818dc5da9bf89e9e6a> /System/Library/Frameworks/QuickLook.framework/QuickLook
+0x2c858000 - 0x2c887fff ContactsAutocomplete armv7  <7ffc722ac6f532288b152c5548d23ad5> /System/Library/PrivateFrameworks/ContactsAutocomplete.framework/ContactsAutocomplete
+0x2c895000 - 0x2c969fff MessageUI armv7  <2d9ef49362c933999262d6d9592d3858> /System/Library/Frameworks/MessageUI.framework/MessageUI
+0x2c96a000 - 0x2c970fff libnetwork.dylib armv7  <46dcdedf016832d1a7d136b9bb4cdbe4> /usr/lib/libnetwork.dylib
+0x2c971000 - 0x2c981fff MobileDeviceLink armv7  <3dff72b9803d39b3a43e545564f3577b> /System/Library/PrivateFrameworks/MobileDeviceLink.framework/MobileDeviceLink
+0x2c982000 - 0x2c9a2fff Network armv7  <0b5fc06f53df3909bf41ce3d3d27eb73> /System/Library/PrivateFrameworks/Network.framework/Network
+0x2ca49000 - 0x2ca74fff MobileBackup armv7  <3a61b1ca65f6367aa3c1e0be42a94977> /System/Library/PrivateFrameworks/MobileBackup.framework/MobileBackup
+0x2cb02000 - 0x2cb17fff FTAWD armv7  <81f6e07b968130d48e76b26afc7e6c3c> /System/Library/PrivateFrameworks/FTAWD.framework/FTAWD
+0x2cb18000 - 0x2cb70fff IMAP armv7  <1c4e9511c8b43a94a302180651794a3f> /System/Library/PrivateFrameworks/Message.framework/MailServices/IMAP.framework/IMAP
+0x2cb77000 - 0x2cc2cfff IMCore armv7  <3c3c917a931638b09fd36c107b05fb44> /System/Library/PrivateFrameworks/IMCore.framework/IMCore
+0x2cc36000 - 0x2cc36fff AdSupport armv7  <7407a0ebb55f33808728e23017e3ec46> /System/Library/Frameworks/AdSupport.framework/AdSupport
+0x2ccf9000 - 0x2cd00fff CloudServices armv7  <b3ea67d7aba63416994da850ed9b29bf> /System/Library/PrivateFrameworks/CloudServices.framework/CloudServices
+0x2cfa6000 - 0x2cfc9fff CalendarUIKit armv7  <09ce1e74bb693f54919739742cde5efb> /System/Library/PrivateFrameworks/CalendarUIKit.framework/CalendarUIKit
+0x2cfca000 - 0x2cfd3fff CoreCDP armv7  <96dcf2f058363f3389b0f877fa254837> /System/Library/PrivateFrameworks/CoreCDP.framework/CoreCDP
+0x2d016000 - 0x2d17cfff EventKitUI armv7  <a6f0f480ba613d2c99db361057114d7c> /System/Library/Frameworks/EventKitUI.framework/EventKitUI
+0x2d1eb000 - 0x2d1f7fff FindMyDevice armv7  <0effb29cb33539b494be5a83bf06bdd6> /System/Library/PrivateFrameworks/FindMyDevice.framework/FindMyDevice
+0x2d1f8000 - 0x2d208fff IAP armv7  <9c4d2cd4c0da302eb9b24640b43e29ef> /System/Library/PrivateFrameworks/IAP.framework/IAP
+0x2d209000 - 0x2d22cfff Pegasus armv7  <84e787a2e5043329ac615ca700d275a2> /System/Library/PrivateFrameworks/Pegasus.framework/Pegasus
+0x2d2c6000 - 0x2d30bfff AVKit armv7  <9156ad4393f83df3bcf8933816662f37> /System/Library/Frameworks/AVKit.framework/AVKit
+0x2d30c000 - 0x2d311fff AITTarget armv7  <a4bcf0eb0e8b3a6da7ee6f3854244b7c> /System/Library/PrivateFrameworks/AITTarget.framework/AITTarget
+0x2d312000 - 0x2d323fff CoreCDPUI armv7  <5a79e3f42563322dacae98f15ca1e91d> /System/Library/PrivateFrameworks/CoreCDPUI.framework/CoreCDPUI
+0x2d589000 - 0x2d59afff ExternalAccessory armv7  <06feb388e8da3c2fb02e9f027951c2b7> /System/Library/Frameworks/ExternalAccessory.framework/ExternalAccessory
+0x2d59b000 - 0x2d5ddfff AppleAccountUI armv7  <b586358695dd36af815ecfedd66f1eea> /System/Library/PrivateFrameworks/AppleAccountUI.framework/AppleAccountUI
+0x2d6cc000 - 0x2d737fff IMAVCore armv7  <ac8a1bf6d3ff33438c955bdbe2802a03> /System/Library/PrivateFrameworks/IMAVCore.framework/IMAVCore
+0x2e59f000 - 0x2e5a5fff iAdServices armv7  <79d59dbd3857397db2a4eddba0aeddbc> /System/Library/PrivateFrameworks/iAdServices.framework/iAdServices
+0x2e6dc000 - 0x2e714fff iAd armv7  <ea7885e0e028313a9c6660c81abdf763> /System/Library/Frameworks/iAd.framework/iAd
+0x2f3d2000 - 0x2f3e7fff CoreRoutine armv7  <2d25b08f4d1e3c6b9e2925113b5140e5> /System/Library/PrivateFrameworks/CoreRoutine.framework/CoreRoutine
+0x2f712000 - 0x2f72bfff FMCore armv7  <4993f7c423f23a0d8e1fa05972a5aca3> /System/Library/PrivateFrameworks/FMCore.framework/FMCore
+0x2f812000 - 0x2f8cffff PassKitCore armv7  <f39d8ab756ef326e9ddef425fa30579d> /System/Library/PrivateFrameworks/PassKitCore.framework/PassKitCore
+0x2f9e2000 - 0x2fa53fff CommunicationsSetupUI armv7  <937d0ab441633ed58b72753486093564> /System/Library/PrivateFrameworks/CommunicationsSetupUI.framework/CommunicationsSetupUI
+0x301ce000 - 0x301f4fff CallHistory armv7  <c5eebbd8616038f2b00f14c797fc993c> /System/Library/PrivateFrameworks/CallHistory.framework/CallHistory
+0x301ff000 - 0x30211fff CellularPlanManager armv7  <a312f2faeac63fbb96e066a2e66eccff> /System/Library/PrivateFrameworks/CellularPlanManager.framework/CellularPlanManager
+0x3036e000 - 0x303c2fff CoreBrightness armv7  <07520273b53737f6a1cae0c04c2a2662> /System/Library/PrivateFrameworks/CoreBrightness.framework/CoreBrightness
+0x303d5000 - 0x303f8fff FMCoreUI armv7  <ddef2cfaa5983451b0ab5f666aaeae49> /System/Library/PrivateFrameworks/FMCoreUI.framework/FMCoreUI
+0x303f9000 - 0x30412fff FMF armv7  <425eaa7f62c6385fb106f00a5a7d3434> /System/Library/PrivateFrameworks/FMF.framework/FMF
+0x30413000 - 0x30419fff FamilyCircle armv7  <99f03051b220393bb0628adb48daa7c8> /System/Library/PrivateFrameworks/FamilyCircle.framework/FamilyCircle
+0x307e8000 - 0x30879fff HomeKit armv7  <0ab77f4e5e903bf2ba4578f21a37a93e> /System/Library/Frameworks/HomeKit.framework/HomeKit
+0x309b5000 - 0x309d4fff FMFUI armv7  <02acb8c48d9438e083eb62ebab9ce4d2> /System/Library/PrivateFrameworks/FMFUI.framework/FMFUI
+0x30f43000 - 0x30f72fff ToneKit armv7  <cad43e07187d38df8236979e2b49b8b8> /System/Library/PrivateFrameworks/ToneKit.framework/ToneKit
+0x3100d000 - 0x31059fff libstdc++.6.dylib armv7  <246bef8685e53c8ba04c28f6d568c45e> /usr/lib/libstdc++.6.dylib
+0x3105a000 - 0x3105cfff libutil.dylib armv7  <86e9766b861a38948aacc79217ec865a> /usr/lib/libutil.dylib
+0x3201f000 - 0x320befff PreferencesUI armv7  <d513fd302e1732c6bbccf7e834028b37> /System/Library/PrivateFrameworks/PreferencesUI.framework/PreferencesUI
+0x36937000 - 0x36937fff libgcc_s.1.dylib armv7  <14ccb2cfcedb35e3acf57d4b31908c20> /usr/lib/libgcc_s.1.dylib
+
+Error Formulating Crash Report:
+Failed while requesting activity/breadcrumb diagnostics
+
